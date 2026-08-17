@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify — Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="brand">
+      <img src="log.png" alt="">
+      <span>Spotify</span>
+    </div>
+    <ul class="nav-links">
+      <li class="active">Home</li>
+      <li>About</li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <section class="now-playing">
+      <div class="disc-wrap" id="discWrap">
+        <img id="npCover" class="disc" src="covers/1.jpg" alt="">
+        <button id="heroPlayBtn" class="hero-play" aria-label="Play">
+          <img id="heroPlayIcon" src="play-icon-white.svg" alt="">
+        </button>
+      </div>
+      <h1 id="npTitle">Select a track</h1>
+      <p id="npArtist">Choose a song from the list</p>
+    </section>
+
+    <section class="songlist">
+      <h2>Your playlist</h2>
+      <div class="song-items" id="songItems"></div>
+    </section>
+
+  </main>
+
+  <footer class="bottom">
+    <div class="bar-track">
+      <img id="barCover" src="covers/1.jpg" alt="">
+      <div class="bar-track-text">
+        <span id="barTitle">Nothing playing</span>
+        <span id="barArtist">&nbsp;</span>
+      </div>
+      <img id="gif" src="blendertimer-audio-8777.gif" alt="">
+    </div>
+
+    <div class="bar-controls">
+      <div class="icon">
+        <button id="prevBtn" class="icon-btn" aria-label="Previous track">
+          <img src="step-backward-icon-white.svg" alt="">
+        </button>
+        <button id="masterplayBtn" class="icon-btn play-main" aria-label="Play">
+          <img id="masterplay" src="play-icon-white.svg" alt="">
+        </button>
+        <button id="nextBtn" class="icon-btn" aria-label="Next track">
+          <img src="step-forward-icon-white.svg" alt="">
+        </button>
+      </div>
+      <div class="bar-progress-row">
+        <span id="curTime">0:00</span>
+        <input type="range" id="myprogressbar" min="0" max="100" value="0" aria-label="Seek">
+        <span id="durTime">0:00</span>
+      </div>
+    </div>
+
+    <div class="bar-volume">
+      <span class="vol-icon" aria-hidden="true">🔊</span>
+      <input type="range" id="volumeBar" min="0" max="100" value="80" aria-label="Volume">
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
